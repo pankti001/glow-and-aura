@@ -124,7 +124,7 @@ p { margin: 0 0 1rem; }
   transition: background-color .35s ease, color .35s ease, border-color .35s ease, transform .35s var(--ease);
 }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px var(--wine-glow); }
-.btn-primary { background: var(--burgundy); color: var(--bg); }
+.btn-primary { background: #1f6f5c; color: var(--bg); } /* CACHE TEST: was var(--burgundy) */
 .btn-primary:hover { background: var(--burgundy-lift); border-color: var(--burgundy-lift); }
 .btn-outline:hover { background: var(--burgundy); color: var(--bg); }
 .btn-block { width: 100%; }
